@@ -1,0 +1,50 @@
+{
+  "selectedTemplate": "harvard-classic",
+  "basics": {
+    "name": "Camila",
+    "surname": "Valdés",
+    "profession": "Ingeniera Comercial | Analista de Datos",
+    "email": "camila.valdes@email.com",
+    "phone": "+56 9 8765 4321",
+    "location": "Santiago, Chile",
+    "linkedin": "://linkedin.com",
+    "website": "://website.com",
+    "photo": "",
+    "summary": "Profesional con 4 años de experiencia optimizando procesos comerciales mediante análisis de datos y automatización de reportes, logrando incrementos sostenidos en retención de clientes."
+  },
+  "experience": [
+    {
+      "company": "Empresa Retail S.A.",
+      "position": "Analista Senior de Business Intelligence",
+      "location": "Santiago, Chile",
+      "startDate": "03/2023",
+      "endDate": "Presente",
+      "highlights": [
+        "Reduje en un 35% el tiempo de generación de reportes mensuales automatizando tableros en Power BI y SQL.",
+        "Identifiqué oportunidades de venta cruzada que aumentaron el ticket promedio en un 12% durante 2024."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidad de Chile",
+      "degree": "Ingeniería Comercial",
+      "location": "",
+      "startDate": "",
+      "endDate": "2020",
+      "summary": ""
+    }
+  ],
+  "skills": [
+    "SQL",
+    "Power BI",
+    "Excel Avanzado",
+    "Python",
+    "Análisis de KPIs",
+    "Gestión de Proyectos"
+  ],
+  "languages": [
+    { "language": "Español", "fluency": "Nativo" },
+    { "language": "Inglés", "fluency": "Avanzado" }
+  ]
+}
